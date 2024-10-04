@@ -1,1 +1,2 @@
-Welcome to the cc-hw04 wiki!
+Project 4 Experimental clock/calendar
+* project concept
