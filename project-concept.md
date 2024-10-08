@@ -28,3 +28,10 @@ the growth of a rice plant/ define the transformation regulation based on the ke
 * 实时检测当前小时是否变化：程序会持续监测当前小时数，如果发生变化，就会生成新的圆圈并播放新的音符，同时继续播放音乐。
 5. 粒子动画
 * 生成粒子：在画布上生成500个粒子，模拟宇宙星云的横向移动效果。这些粒子在画布上随机运动，形成流动的视觉效果。
+
+Initial Idea:
+https://github.com/user-attachments/assets/10c053ac-e495-4516-bd24-aebc49e645c1
+
+Combine with Taiji and Particles:
+
+
