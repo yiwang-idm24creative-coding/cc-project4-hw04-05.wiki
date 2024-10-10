@@ -1,37 +1,49 @@
-audio
+**Define the transformation of time regulation based on the keys of the audio**
+
+**Visual combined Taiji**
+
+1. Background:Taiji
+* Draw a Taiji as the background
+* Rotation by 6 degrees per minute: The Taiji diagram rotates 6 degrees every minute, based on the current minute, creating a dynamic effect.
+2. Music playback
+* User clicks to play music: When the user clicks the play button, the program will play a corresponding note based on the current hour. For example, if it’s 7 o'clock, the note B4 will be played.
+* Mapping pitch, volume, and playback speed:
+    * Pitch mapped to hour: Map the 24 hours of the day to different notes, forming a C major scale where each hour corresponds to a specific note.
+    * Volume mapped to minutes: Map the minutes (0 to 59) to the volume range (0.2 to 1). For instance, the volume is higher during the day and lower at night.
+    * Playback speed mapped to seconds: Map the seconds (0 to 59) to the playback speed range (0.5 to 2).
+3. Generating circles
+* Generate circles based on the current hour: Each time the hour changes, a corresponding number of circles (1 to 24) are generated.
+* Falling effect for circles:
+    * The starting position of the circles is random, but they will eventually distribute around the outer edge of the Taiji diagram. Each circle corresponds to an hour.
+    * The falling speed and position of the circles are mapped to the current minute: the speed range is 1 to 20.
+    * The horizontal movement speed of the circles is also based on the current minute, ranging from 1 to 20.
+    * The "breathing effect" (size fluctuation) of the circles will also be adjusted based on the current second, with their diameter changing between 1 and 40.
+4. Time change detection
+* Real-time detection of hour changes: The program continuously monitors the current hour, and if it changes, new circles are generated, and a new note is played, while the music playback continues.
+5. Particle animation
+* Generate particles: 500 particles are generated on the canvas, simulating the effect of a cosmic nebula moving laterally. These particles move randomly across the canvas, creating a flowing visual effect.
+
+Initial Idea:
+https://github.com/user-attachments/assets/10c053ac-e495-4516-bd24-aebc49e645c1
+
+Combine with Taiji and Particles:
+
 reference :
 
 1.[keys major key of music](https://www.musicca.com/keys#:~:text=A%20key%20is%20a%20group,change%20key%20along%20the%20way.)
 
 2.[music note to frequency](https://mixbutton.com/mixing-articles/music-note-to-frequency-chart/)
 
+3.[load sound](https://p5js.org/reference/p5/loadSound/)
 
-the growth of a rice plant/ define the transformation regulation based on the keys of the audio
+4.[oscillator in p5js](https://p5js.org/tutorials/simple-melody-app/)
 
-1. 背景和太极图
-* 背景为太极图：在程序中绘制一个太极图作为背景。
-* 每分钟旋转6度：太极图每分钟根据当前的分钟数旋转6度，形成动态效果。
-2. 音乐播放
-* 用户点击播放音乐：当用户点击播放按钮时，程序会根据当前的小时数播放对应的音符。例如，如果是7点，则播放B4音符。
-* 音高、音量和播放速度的映射：
-    * 小时值映射音高：将一天的24小时映射到不同的音符上。每个小时对应一个音符，形成C大调的音阶。
-    * 分钟映射音量：将分钟数（0到59）映射到音量范围（0.2到1）。例如，白天音量大，晚上音量小。
-    * 秒数映射音乐播放速度：将秒数（0到59）映射到音乐播放速度范围（0.5到2）。
-3. 生成圆圈
-* 根据当前小时数生成圆圈：每当小时数变化时，生成相应数量的圆圈（0到12个）。
-* 圆圈的下落效果：
-    * 圆圈的起始位置是随机的，但最终会围绕太极图的外围分布。每一个圆圈对应一个小时数。
-    * 圆圈的掉落速度和位置会根据当前分钟数进行映射：速度范围是1到20。
-    * 圆圈的横向移动速度也是基于当前分钟数，范围是-5到5。
-    * 圆圈的“呼吸效果”（呼吸大小变化）也会基于当前秒数进行调整，其直径在1到30之间变化。
-4. 时间变化检测
-* 实时检测当前小时是否变化：程序会持续监测当前小时数，如果发生变化，就会生成新的圆圈并播放新的音符，同时继续播放音乐。
-5. 粒子动画
-* 生成粒子：在画布上生成500个粒子，模拟宇宙星云的横向移动效果。这些粒子在画布上随机运动，形成流动的视觉效果。
+5.[map time value](https://p5js.org/reference/p5/map/)
 
-Initial Idea:
-https://github.com/user-attachments/assets/10c053ac-e495-4516-bd24-aebc49e645c1
+6.[Draw Taiji](https://blog.csdn.net/m0_73505782/article/details/132838033)
 
-Combine with Taiji and Particles:
+7.[Generate particles](https://download.csdn.net/download/weixin_40090511/87953783?ops_request_misc=%25257B%252522request%25255Fid%252522%25253A%2525223118E425-3A21-4FD0-A742-F9FD0654FEB7%252522%25252C%252522scm%252522%25253A%25252220140713.130102334.pc%25255Fall.%252522%25257D&request_id=3118E425-3A21-4FD0-A742-F9FD0654FEB7&biz_id=1&utm_medium=distribute.pc_search_result.none-task-download-2~all~first_rank_ecpm_v1~rank_v31_ecpm-5-87953783-null-null.142%5Ev100%5Epc_search_result_base3&utm_term=%25E9%25A3%2598%25E6%25B5%25AE%25E7%25B2%2592%25E5%25AD%2590&spm=1018.2226.3001.4187.6)
+
+
 
 
